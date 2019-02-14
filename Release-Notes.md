@@ -12,7 +12,7 @@
 * Some more ConfigFilesAPI rewrites.
 * Better screen message handling incase of errors or incomplete configurations.
 
-## main branch
+## Master branch
 ### V3.4 Changes:
 * Setting catagory_num and subcategory_num for Lights. 
 * Setting lamp model and manufacturer in attribute rather than variable.
