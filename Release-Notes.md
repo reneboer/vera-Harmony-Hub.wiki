@@ -1,4 +1,4 @@
-# Harmony Hub Release notes
+# Harmony Hub Plug-in Release notes
 ## Development branch
 ### V3.5 Changes
 * On OpenLuup no JSON rewrite is needed as panels are dynamic. Should avoid new (dummy) device on upgrade.
