@@ -1,0 +1,38 @@
+## Configure the Harmony Hub Control Plug-in
+First complete the settings page. Do not use the Advanced tab to enter any data, always use the Settings tab.
+Enter the Harmony Hub IP address. You should configure your LAN router to always assign that same IP address to your Harmony Hub. When you change the IP address, your Vera will reload and connect to the Hub.
+
+![Settings](https://github.com/reneboer/vera-Harmony-Hub/blob/master/wikiImages/WikiImageSettings.png)
+
+When Ok acknowledge interval is set, the icon will show with a green background after a command is completed for that number of seconds.
+
+After you have defined activities, you can configure one of those as a Default Activity that will be selected when SetTarget = 1. 
+
+When Enable Remote Icon Images is Yes the Icon images will be pulled from a remote web server (github) rather than from you Vera. Benefits are that you will also see the Icons when accessing your Vera remotely. Drawback you need an internet connection, even with local use. This is Vera only, openLuup does not require this setting. When changing this setting your Vera Luup will reload and you must refresh your browser.
+
+You can set your own preferred log level when you need to debug some odd behavior or just want to see how things flow in more detail.
+
+On the Control tab you should now see the message it is time to map the activities to buttons
+
+![Control](https://github.com/reneboer/vera-Harmony-Hub/blob/master/wikiImages/WikiImageSettings.png)
+
+## Set up the Harmony Activities
+After saving the settings you can start to configure the activities that you want as buttons on the Vera UI.
+Open the Activities Tab. You can specify up to 25 buttons as you selected in your settings. The buttons will map to one of the activities you configured on your Hub.
+
+You can enter your own description in the Label input. If you leave it blank it will use the description from your Hub as shown in the dropdown.
+
+![Button1](https://github.com/reneboer/vera-Harmony-Hub/blob/master/wikiImages/WikiImageButtons1.png)
+
+Once you selected the activities and specified the labels for the buttons, click Save Changes.
+After a few seconds you will see the message; Changes to the buttons made. Your Vera will reload, so wait a minute and refresh your browser page! On openLuup, no reload is required. The changes are instant.
+
+![Main1](https://github.com/reneboer/vera-Harmony-Hub/blob/master/wikiImages/WikiImageMain1.png)
+
+The control panel will look like this. Also showing the defined buttons.
+From the control panel you can send a ChangeChannel command. Enter the desired channel number in the input and click the Change button.
+
+There could be a situation the plug-in may not have the latest Hub configuration, click Update if in doubt.
+
+![Control 2](https://github.com/reneboer/vera-Harmony-Hub/blob/master/wikiImages/WikiImageControl2.png)
+
