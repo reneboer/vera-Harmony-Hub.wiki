@@ -1,5 +1,7 @@
 # Harmony Hub Plug-in Release notes
 ## Development branch
+
+## Master branch
 ### V3.5 Changes
 * On OpenLuup no JSON rewrite is needed as panels are dynamic. Should avoid new (dummy) device on upgrade.
 * Corrected button width setting by not fixing the number of buttons per row (UI7 only).
@@ -9,10 +11,10 @@
 * J_Harmony.js is now for UI7 and openLuup. J_Harmony_UI5.js for old systems.
 * Added action to change log level without reload
 * Added action to change Remote Images settings in LUA.
+* When device manufacturer is Sonos then the playing Album and last known Volume are shown.
 * Some more ConfigFilesAPI rewrites.
 * Better screen message handling incase of errors or incomplete configurations.
 
-## Master branch
 ### V3.4 Changes:
 * Setting catagory_num and subcategory_num for Lights. 
 * Setting lamp model and manufacturer in attribute rather than variable.
