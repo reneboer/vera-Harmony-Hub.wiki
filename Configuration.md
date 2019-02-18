@@ -36,5 +36,6 @@ There could be a situation the plug-in may not have the latest Hub configuration
 
 ![Control 2](https://github.com/reneboer/vera-Harmony-Hub/blob/master/wikiImages/WikiImageControl2.png)
 
+Next: [Device Setup](https://github.com/reneboer/vera-Harmony-Hub/wiki/Device-Setup)
 
 [Back to User Guide index](https://github.com/reneboer/vera-Harmony-Hub/wiki/User-Guide)
