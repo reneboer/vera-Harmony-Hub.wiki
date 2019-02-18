@@ -9,3 +9,5 @@ As of version 2.7 this plugin also work on openLuup. To install do not copy the 
 The device will show with a red icon when first installed, but not yet configured:
 
 ![Inst](https://github.com/reneboer/vera-Harmony-Hub/blob/master/wikiImages/WikiImage1.png)
+
+[Back to User Guide index](https://github.com/reneboer/vera-Harmony-Hub/wiki/User-Guide)
