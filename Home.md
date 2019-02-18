@@ -1,1 +1,16 @@
-Welcome to the vera-Harmony-Hub wiki!
+Welcome to the Harmony-Hub wiki pages!
+
+The Harmony Hub plugin will interface with the [Logitech Harmony Hub product](https://www.logitech.com/en-us/product/harmony-hub). This plugin will fully integrate remote control in-to your Vera Home Automation. 
+
+Version 3.0 is a complete rewrite. It keeps the connection with the Hub open all times and gets real-time updates on changes, initiated by any source; a remote, the mobile app, etc.
+
+With Version 3.3 it also supports Phillis Hue Lights that can be controlled via the Hub. Thus-far only tested with Color Lights, and the Phillips V1 hub. Testers for other combinations are welcome.
+
+With V3.5 there are some more details shown for Sonos devices; The status (pause, play), the Volume, the Title, Artist, Album and track. 
+
+See the [Vera Forum Topic](http://forum.micasaverde.com/index.php/topic,28689.0.html) for details more information and discussions. 
+
+User Guide.
+Release Notes.
+
+
