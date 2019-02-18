@@ -10,8 +10,8 @@ With V3.5 there are some more details shown for Sonos devices; The status (pause
 
 See the [Vera Forum Topic](http://forum.micasaverde.com/index.php/topic,28689.0.html) for details more information and discussions. 
 
-*[User Guide](https://github.com/reneboer/vera-Harmony-Hub/wiki/User-Guide)
+* [User Guide](https://github.com/reneboer/vera-Harmony-Hub/wiki/User-Guide)
 
-*[Release Notes](https://github.com/reneboer/vera-Harmony-Hub/wiki/Release-Notes)
+* [Release Notes](https://github.com/reneboer/vera-Harmony-Hub/wiki/Release-Notes)
 
 
