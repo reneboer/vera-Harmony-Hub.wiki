@@ -12,4 +12,5 @@ The device will show with a red icon when first installed, but not yet configure
 
 ![Inst](https://github.com/reneboer/vera-Harmony-Hub/blob/master/wikiImages/WikiImage1.png)
 
+Next: [Configuration](https://github.com/reneboer/vera-Harmony-Hub/wiki/Configuration)
 [Back to User Guide index](https://github.com/reneboer/vera-Harmony-Hub/wiki/User-Guide)
