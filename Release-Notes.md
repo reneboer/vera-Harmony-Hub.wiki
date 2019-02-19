@@ -2,6 +2,10 @@
 ## Development branch
 
 ## Master branch
+### V3.6 Changes:
+* Fix for generating Sonos specific JSON.
+* Fix for changed Hub discovery options with Hub version 4.15.250 released Feb 19 2019. Not sure how long it will work. May brake on some next Harmony release again.
+* The Hub Friendly Name is no longer available. Is cosmetic only.
 ### V3.5 Changes
 * On OpenLuup no JSON rewrite is needed as panels are dynamic. Should avoid new (dummy) device on upgrade.
 * Corrected button width setting by not fixing the number of buttons per row (UI7 only).
