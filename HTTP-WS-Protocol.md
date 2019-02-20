@@ -1,4 +1,4 @@
-## HTTP and Websocket protocol details.
+#### HTTP and Websocket protocol details.
 
 See this link for details on the HTTP requests and Websocket requests and their replies [HTTP/WS Protocol](https://github.com/reneboer/diy-harmonyhub/blob/master/README.md).
 
