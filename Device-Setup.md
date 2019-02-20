@@ -1,4 +1,3 @@
-## Device Setup
 Now the activities you want to control via your Vera have been set-up, you need create and configure the controls for devices. The controls for these devices are known as Child Devices as they are under control of the main (parent) Harmony Hub Control device. The child devices created will match to a device configured on your Harmony Hub. For each child device you can configure up to 25 buttons that will send a command to that device. 
 
 ![Devices](https://github.com/reneboer/wikiImages/blob/master/HH_WikiImageDevices.png)
