@@ -9,7 +9,7 @@ When you have configured a Philips Hue bridge on your Harmony, any configured la
 
 When Create child devices embedded is yes, the child devices will show in the same room as the main Harmony Hub Control device.
 
-When you change the room of a child device, the child device will get recreated again in the same room as the parent, and you will lose its button definitions! This will also happen when changing the Create child devices embedded setting.
+When you change the room of a child device, the child device will get recreated again in the same room as the parent, and you will lose its button definitions! This will also happen when changing the Create child devices embedded setting. So set this as needed before getting to the next step.
 
 After clicking Save Changes, your Vera will reload several times. This is normal behavior when adding or removing child devices.
 
