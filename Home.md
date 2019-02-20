@@ -14,4 +14,4 @@ See the [Vera Forum Topic](http://forum.micasaverde.com/index.php/topic,28689.0.
 
 * [Release Notes](https://github.com/reneboer/vera-Harmony-Hub/wiki/Release-Notes)
 
-
+* [HTTP/WS Protocol information](https://github.com/reneboer/vera-Harmony-Hub/wiki/HTTP-WS-Protocol)
