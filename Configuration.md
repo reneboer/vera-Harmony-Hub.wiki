@@ -1,6 +1,4 @@
-## Configure the Harmony Hub Control Plug-in
-First complete the settings page. Do not use the Advanced tab to enter any data, always use the Settings tab.
-Enter the Harmony Hub IP address. You should configure your LAN router to always assign that same IP address to your Harmony Hub. When you change the IP address, your Vera will reload and connect to the Hub.
+First step is to complete the settings page. Do not use the Advanced tab to enter any data, always use the Settings tab. Enter the Harmony Hub IP address. You should configure your LAN router to always assign that same IP address to your Harmony Hub. When you change the IP address, your Vera will reload and (re)connect to the Hub.
 
 ![Settings](https://github.com/reneboer/wikiImages/blob/master/HH_WikiImageSettings.png)
 
