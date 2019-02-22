@@ -135,7 +135,7 @@ rc, rs, jb, rarg = luup.call_action("urn:rboer-com:serviceId:Harmony1", "FindAct
 
 Turn off polling;
 ````
-rc, rs, jb, rarg = luup.call_action("urn:rboer-com:serviceId:Harmony1", " SetHubPolling",{newPollingFlag=”0”},28)
+rc, rs, jb, rarg = luup.call_action("urn:rboer-com:serviceId:Harmony1", "SetHubPolling",{newPollingFlag=”0”},28)
 ````
 
 Send a VolumeUp command with holding the button for five seconds to child device #30;
