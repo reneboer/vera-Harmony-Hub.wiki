@@ -2,6 +2,10 @@
 ## Development branch
 
 ## Master branch
+### V3.7 Changes:
+* Only obtain Hub remote ID on setup or IP address change. reduces problems when Logitech changes to API again.
+* Increased socket timeout from 10 to 30 seconds to allow load large Hub configs.
+* Better busy check and call_actions will now return failed (3) job status when busy and not stack requests.
 ### V3.6 Changes:
 * Fix for generating Sonos specific JSON.
 * Fix for changed Hub discovery options with Hub version 4.15.250 released Feb 19 2019. Not sure how long it will work. May brake on some next Harmony release again.
