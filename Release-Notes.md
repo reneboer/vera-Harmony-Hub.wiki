@@ -3,9 +3,9 @@
 
 ## Master branch
 ### V3.7 Changes:
-* Only obtain Hub remote ID on setup or IP address change. Reduces problems when Logitech changes to API again.
+* Only obtain Hub remote ID on setup or IP address change. Reduces the change of problems when Logitech changes to API again.
 * Increased socket timeout from 10 to 30 seconds to allow load large Hub configs.
-* Better busy check and call_actions will now return failed (3) job status when busy and not stack requests.
+* Better busy check and call_actions will now return failed (3) job status when busy and not overlap requests.
 ### V3.6 Changes:
 * Fix for generating Sonos specific JSON.
 * Fix for changed Hub discovery options with Hub version 4.15.250 released Feb 19 2019. Not sure how long it will work. May brake on some next Harmony release again.
@@ -21,7 +21,7 @@
 * Added action to change Remote Images settings in LUA.
 * When device manufacturer is Sonos then the playing Album and last known Volume are shown.
 * Some more ConfigFilesAPI rewrites.
-* Better screen message handling incase of errors or incomplete configurations.
+* Better screen message handling in case of errors or incomplete configurations.
 
 ### V3.4 Changes:
 * Setting catagory_num and subcategory_num for Lights. 
@@ -46,7 +46,7 @@
 * Added change channel command.
 * Added PowerOff command. (= StartActivity with activity ID -1)
 * Added SetPolling command to close & re-open connection to Hub as required.
-* Updated documentation that for openLuup the LUA bit libary is required. (apt-get install lua-bitop)
+* Updated documentation that for openLuup the LUA bit library is required. (apt-get install lua-bitop)
 * Keep connection to Hub open using ws ping, rather then close after each command to keep receiving status data from Hub.
 * Optimized winsocket code for just Hub use and minimized code.
 * Store activities and devices config. Device commands with device instance. Only send getconfig if unknown or statedigest reports new config.
@@ -63,10 +63,10 @@
 * Seperate UI and plugin version to avoid static file rewrites on upgrades if not needed.
 
 ### V2.22 Changes:
-* Test to see if we can combine with Incomming to listen to activity changes rather than polling.
+* Test to see if we can combine with Incoming to listen to activity changes rather than polling.
 
 ### V2.21 Changes:
-* Suspend Poll when away has added option to only stop when CurrentActivityID is -1 (all off). Usefull if away/night/vacation trigger to turn all Off.
+* Suspend Poll when away has added option to only stop when CurrentActivityID is -1 (all off). Useful if away/night/vacation trigger to turn all Off.
 
 ### V2.20 Changes:
 * Support for Home poll only option.
@@ -85,7 +85,7 @@
 * Native ALTUI support.
 
 ### V2.16 Changes:
-* Use luup.attr_get rather than accesing luup.devices directly where possible.
+* Use luup.attr_get rather than accessing luup.devices directly where possible.
 
 ### V2.15 Changes:
 * Option to wait on Hub to fully complete the start of an activity or not.
@@ -112,19 +112,19 @@ Fix for error message on starting an activity with more than 9 steps.
 
 ### V2.8 Changes:
 * Child devices no longer show the delete button.
-* Extra check on length of returned activity ID. Seems scambled after a failed poll (openLuup issue only?)
+* Extra check on length of returned activity ID. Seems scrambled after a failed poll (openLuup issue only?)
 
 ### V2.7 Changes: 
 * Fix for UI5 and other systems not having dkjson lib installed.
 * Fix for possible double scene triggers.
-* Support for disable attribute so you can disable the plugin without deinstallation.				
+* Support for disable attribute so you can disable the plugin without de-installation.				
 
 ### V2.6.1 Changes:
 * Fix for openLuup support and proper definition of parent and child Device and Implementation files.
 
 ### V2.6 Changes:
 * openLuup support
-* Handle harmony Hub response when new and current activty are the some one.
+* Handle harmony Hub response when new and current activity are the some one.
 * Minor enhancements for ALTUI drawing after first install
 
 ### V2.5 Changes:
