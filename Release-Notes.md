@@ -1,7 +1,7 @@
 # Harmony Hub Plug-in Release notes
-## Development branch
 
-## Master branch
+### V3.8 Changes:
+* Fix of non fatal error in case no Hue lamps are present.
 ### V3.7 Changes:
 * Only obtain Hub remote ID on setup or IP address change. Reduces the change of problems when Logitech changes to API again.
 * Increased socket timeout from 10 to 30 seconds to allow load large Hub configs.
