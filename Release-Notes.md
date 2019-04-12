@@ -1,5 +1,3 @@
-# Harmony Hub Plug-in Release notes
-
 ### V3.8 Changes:
 * Fix of non fatal error in case no Hue lamps are present.
 ### V3.7 Changes:
