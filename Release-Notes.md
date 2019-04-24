@@ -1,3 +1,6 @@
+### V3.9 Changes:
+* Several fixes for Vera UI5.
+* Reading domain name from Hub Config request.
 ### V3.8 Changes:
 * Fix of non fatal error in case no Hue lamps are present.
 ### V3.7 Changes:
