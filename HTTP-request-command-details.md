@@ -35,7 +35,7 @@ Turn the Hub off;
 http://192.168.1.1/port_3480/data_request?id=lr_Harmony66&cmd=power_off
 ````
 
-Start the sequence Show Recordings;
+Start the Button sequence Show Recordings;
 ````
 http://192.168.1.1/port_3480/data_request?id=lr_Harmony66&cmd=start_activity&cmdp1="Show Recordings"
 ````
