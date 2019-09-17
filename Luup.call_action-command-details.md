@@ -25,7 +25,7 @@ SetHubPolling (newPollingFlag: “0” or “1”) determines is the WebSocket i
 * Input : DeviceID, Command, Duration
 * Output: None
 
-**IssueSequenceCommand**, Send a series of commands associated to the current activity as configured in you Hub. You can specify the SequenceID number or Sequence name. 
+**IssueSequenceCommand**, Start a Button Sequence. You can specify the SequenceID number or Sequence name. The Sequence name is the name you created on your Hub.
 * Input : SequenceID or SequenceName
 * Output: None
 
