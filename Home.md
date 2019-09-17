@@ -8,6 +8,8 @@ With Version 3.3 it also supports Phillis Hue Lights that can be controlled via 
 
 With V3.5 there are some more details shown for Sonos devices; The status (pause, play), the Volume, the Title, Artist, Album and track. 
 
+As of V3.11 there is support for activity sequences Harmony has introduced.
+
 See the [Vera Forum Topic](http://forum.micasaverde.com/index.php/topic,28689.0.html) for details more information and discussions. 
 
 * [User Guide](https://github.com/reneboer/vera-Harmony-Hub/wiki/User-Guide)
