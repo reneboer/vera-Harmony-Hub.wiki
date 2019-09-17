@@ -1,5 +1,5 @@
 In LUA you can use the following luup.call_action commands in scenes LUUP code or your own plug ins: 
-`GetCurrentActivityID`, `StartActivity`, `PowerOff`, `IssueDeviceCommand`, `ChangeChannel`, `SetHubPolling`, `SetLogLevel`, `SetRemoteImages`, `FindActivityByID`, `FindActivityByName`, `FindDeviceByID`, `FindDeviceByName`, `ForceUpdateConfiguration`, `SetTarget`, `SendDeviceCommand`, `SetLoadLevelTarget`, `SetColorRGB`, `SetColor`.
+`GetCurrentActivityID`, `StartActivity`, `PowerOff`, `IssueDeviceCommand`, `IssueSequenceCommand`, `ChangeChannel`, `SetHubPolling`, `SetLogLevel`, `SetRemoteImages`, `FindActivityByID`, `FindActivityByName`, `FindDeviceByID`, `FindDeviceByName`, `FindSequenceByID`, `FindSequenceByName`, `ForceUpdateConfiguration`, `SetTarget`, `SendDeviceCommand`, `SetLoadLevelTarget`, `SetColorRGB`, `SetColor`.
 
 When starting an activity or sending a command any set notifications or Scene trigger will fire. The commands are documented by the details and examples below.
 
@@ -23,6 +23,10 @@ SetHubPolling (newPollingFlag: “0” or “1”) determines is the WebSocket i
 
 **IssueDeviceCommand**, Send IR Command to DeviceID, holding the button for Duration seconds. You can specify the DeviceID number or Device name. A duration of zero (0) gives a single click. Do not use a duration for more then 5 seconds as your Vera will not respond to other commands during.
 * Input : DeviceID, Command, Duration
+* Output: None
+
+**IssueSequenceCommand**, Send a series of commands associated to the current activity as configured in you Hub. You can specify the SequenceID number or Sequence name. 
+* Input : SequenceID or SequenceName
 * Output: None
 
 **ChangeChannel**, change the channel of the current activity.
@@ -56,6 +60,14 @@ SetHubPolling (newPollingFlag: “0” or “1”) determines is the WebSocket i
 **FindDeviceByName**, look up the device ID by specifying the device name.
 * Input : DeviceName
 * Output: retDeviceID
+
+**FindSequenceByID**, lookup the sequence name by specifying the sequence ID.
+* Input : SequenceID
+* Output: retSequenceName
+
+**FindSequenceByName**, look up the sequence ID by specifying the sequence name.
+* Input : SequenceName
+* Output: retSequenceID
 
 **ForceUpdateConfiguration**, get the latest configuration details from the Hub.
 * Input : None
@@ -141,6 +153,11 @@ rc, rs, jb, rarg = luup.call_action("urn:rboer-com:serviceId:Harmony1", "SetHubP
 Send a VolumeUp command with holding the button for five seconds to child device #30;
 ````
 rc, rs, jb, rarg = luup.call_action("urn:rboer-com:serviceId:HarmonyDevice1", "SendDeviceCommand",{Command="VolumeUp",Duration="5"},30)
+````
+
+Initiate a Sequence;
+````
+rc, rs, jb, rarg = luup.call_action("urn:rboer-com:serviceId:Harmony1", "IssueSequenceCommand",{SequenceID=”ShowRecordings”},28)
 ````
 
 
