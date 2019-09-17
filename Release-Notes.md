@@ -1,3 +1,9 @@
+### V3.11 Changes:
+* Added IssueSequenceCommand to start a sequence.
+* Added GetSequences, FindSequenceByName, FindSequenceByID commands.
+* Fix for Hue RGB lights control.
+* Child device attributes now set at device creation, not after and at each startup. Requires latest development branch for openLuup (2019.09.14 or later).
+* Fix when saving Device Settings.
 ### V3.9 Changes:
 * Several fixes for Vera UI5.
 * Reading domain name from Hub Config request.
