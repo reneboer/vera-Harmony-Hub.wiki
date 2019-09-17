@@ -1,5 +1,5 @@
 ### V3.11 Changes:
-* Added IssueSequenceCommand to start a sequence.
+* Added IssueSequenceCommand to start a Button Sequence.
 * Added GetSequences, FindSequenceByName, FindSequenceByID commands.
 * Fix for Hue RGB lights control.
 * Child device attributes now set at device creation, not after and at each startup. Requires latest development branch for openLuup (2019.09.14 or later).
