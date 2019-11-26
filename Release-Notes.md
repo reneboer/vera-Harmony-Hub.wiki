@@ -1,3 +1,11 @@
+### V3.15 Changes:
+* Fix in polling routines
+### V3.14 Changes:
+* CustomModeConfiguration has been corrected in 7.30, adapting for change
+### V3.13 Changes:
+* Prepare for 7.30 release where icons can only be in /www/cmh/skins/default/icons/. Change in device json is backward compatible.
+### V3.12 Changes:
+* Fix for http request list_device_commands
 ### V3.11 Changes:
 * Added IssueSequenceCommand to start a Button Sequence.
 * Added GetSequences, FindSequenceByName, FindSequenceByID commands.
