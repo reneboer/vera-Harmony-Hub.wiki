@@ -1,3 +1,7 @@
+### V3.16 Changes:
+* Avoid possible busy deadlock if messages from Harmony are missed.
+* Surpressing confusing log message on UpdateConfig on devices that are Hue lights.
+* Added missing issue_sequence_command to http handler.
 ### V3.15 Changes:
 * Fix in polling routines
 ### V3.14 Changes:
