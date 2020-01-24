@@ -1,3 +1,5 @@
+### V3.17 Changes:
+* WebSocket connect now checks for wrong RemoteID and tries to update. Happens after replacing Hub.
 ### V3.16 Changes:
 * Avoid possible busy deadlock if messages from Harmony are missed.
 * Surpressing confusing log message on UpdateConfig on devices that are Hue lights.
