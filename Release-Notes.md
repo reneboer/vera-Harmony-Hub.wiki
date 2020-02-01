@@ -1,3 +1,5 @@
+### V3.18 Changes:
+* Fix for Vera UI5
 ### V3.17 Changes:
 * WebSocket connect now checks for wrong RemoteID and tries to update. Happens after replacing Hub.
 ### V3.16 Changes:
