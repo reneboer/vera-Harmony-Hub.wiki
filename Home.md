@@ -18,4 +18,6 @@ See the [Vera Forum Topic](http://forum.micasaverde.com/index.php/topic,28689.0.
 
 * [Known limitations](https://github.com/reneboer/vera-Harmony-Hub/wiki/Known-Limitations)
 
+* [Harmony plugin v.s. the Harmony Z-Wave Extender](https://github.com/reneboer/vera-Harmony-Hub/wiki/Harmony-plug-in-v.s.-the-Harmony-Z-Wave-extender-explained)
+
 * [HTTP/WS Protocol information](https://github.com/reneboer/vera-Harmony-Hub/wiki/HTTP-WS-Protocol)
