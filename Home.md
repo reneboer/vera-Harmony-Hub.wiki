@@ -10,7 +10,9 @@ With V3.5 there are some more details shown for Sonos devices; The status (pause
 
 As of V3.11 there is support for Button Sequences Harmony has introduced. See https://support.myharmony.com/en-us/creating-button-sequences for more information.
 
-See the [Vera Forum Topic](http://forum.micasaverde.com/index.php/topic,28689.0.html) for details more information and discussions. 
+V4.0 add support for creating child devices not only for the Harmony Devices, but also the Activities. This allows to create child device that has all commands and button sequences for one Activity in one place.
+
+See the [Vera Forum Topic](https://community.getvera.com/c/plugins-and-plugin-development/harmony-hub-control/176) for details more information and discussions. 
 
 * [User Guide](https://github.com/reneboer/vera-Harmony-Hub/wiki/User-Guide)
 
