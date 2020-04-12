@@ -1,3 +1,9 @@
+### V4.0 Changes:
+* Added Child devices for activities that can hold all command for the Activity as well as its sequences.
+* Added list_activity_commands (for http handler)
+* SendDeviceCommand can now handle Device and Activity child devices, and Sequences (only by Name) for Activity child devices. Required for GUI handling.
+* Improved variable and log module.
+* Eliminated some sleep statements.
 ### V3.18 Changes:
 * Fix for Vera UI5
 ### V3.17 Changes:
