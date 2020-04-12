@@ -2,7 +2,7 @@ Now the activities you want to control via your Vera have been set-up, you need 
 
 ![Devices](https://github.com/reneboer/wikiImages/blob/master/HH_WikiImageDevices.png)
 
-Go to the Devices tab. In the dropdown you can select one, several, or all your Harmony devices. For each selected device, a child device will be created. To select multiple devices use Ctrl-click. Remember to hold the Ctrl-key if you want to add a device later.
+Go to the Devices tab. In the drop down you can select one, several, or all your Harmony devices. For each selected device, a child device will be created. To select multiple devices use Ctrl-click. Remember to hold the Ctrl-key if you want to add a device later.
 
 When you have configured a Philips Hue bridge on your Harmony, any configured lamps will show in the second drop down. Select the lamps you want to control. The lamps will have a matching Light child device created.
 
@@ -12,7 +12,7 @@ When you change the room of a child device, the child device will get recreated 
 
 After clicking Save Changes, your Vera will reload several times. This is normal behavior when adding or removing child devices.
 
-For each child device you can configure Buttons just as for the main device. Each Button is mapped to a command of the Harmony Device the child device is created for.
+For each child device you can configure Buttons just as for the main device. Each Button is mapped to a command of the Harmony Device the child device is created for. For an Activity Child device you can also select any Button Sequences you defined for the activity in your Harmony setup. The sequences for the activity will show at the end of the drop down list.
 
 ![Device Settings](https://github.com/reneboer/wikiImages/blob/master/HH_WikiImageDeviceSettings.png)
 
