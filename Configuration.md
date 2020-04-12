@@ -20,6 +20,8 @@ Open the Activities Tab. You can specify up to 25 buttons as you selected in you
 
 You can enter your own description in the Label input. If you leave it blank it will use the first eight characters of the activity description from your Hub as shown in the drop-down.
 
+When selecting Yes for Activity Child Device, a child device will be created for the activity. In a next step you can configure the command buttons for that activity child as explained in the [Device Setup](https://github.com/reneboer/vera-Harmony-Hub/wiki/Device-Setup) page.
+
 ![Button1](https://github.com/reneboer/wikiImages/blob/master/HH_WikiImageButtons1.png)
 
 Once you selected the activities and specified the labels for the buttons, click Save Changes.
