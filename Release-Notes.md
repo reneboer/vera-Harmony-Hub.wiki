@@ -1,3 +1,7 @@
+### V4.1 Changes:
+* Improved reconnect handling.
+* Use of cjson if available (aprox 10x faster) than dkjson. Dropped own json version.
+* Support for compact device configuration
 ### V4.0 Changes:
 * Added Child devices for activities that can hold all command for the Activity as well as its sequences.
 * Added list_activity_commands (for http handler)
