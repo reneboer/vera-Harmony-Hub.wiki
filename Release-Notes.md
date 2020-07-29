@@ -1,3 +1,6 @@
+### V4.4 Changes:
+* Added SetSleepTimer and CancelSleepTimer commands
+* Fix for openLuup in case cjson package is not installed.
 ### V4.2 Changes:
 * Added list_automation_config (for http handler)
 ### V4.1 Changes:
