@@ -1,5 +1,5 @@
 In LUA you can use the following luup.call_action commands in scenes LUUP code or your own plug ins: 
-`GetCurrentActivityID`, `StartActivity`, `PowerOff`, `IssueDeviceCommand`, `IssueSequenceCommand`, `ChangeChannel`, `SetHubPolling`, `SetLogLevel`, `SetRemoteImages`, `FindActivityByID`, `FindActivityByName`, `FindDeviceByID`, `FindDeviceByName`, `FindSequenceByID`, `FindSequenceByName`, `ForceUpdateConfiguration`, `SetTarget`, `SendDeviceCommand`, `SetLoadLevelTarget`, `SetColorRGB`, `SetColor`.
+`GetCurrentActivityID`, `StartActivity`, `PowerOff`, `IssueDeviceCommand`, `IssueSequenceCommand`, `ChangeChannel`, `SetSleepTimer`, `CancelSleepTimer`, `SetHubPolling`, `SetLogLevel`, `SetRemoteImages`, `FindActivityByID`, `FindActivityByName`, `FindDeviceByID`, `FindDeviceByName`, `FindSequenceByID`, `FindSequenceByName`, `ForceUpdateConfiguration`, `SetTarget`, `SendDeviceCommand`, `SetLoadLevelTarget`, `SetColorRGB`, `SetColor`.
 
 When starting an activity or sending a command any set notifications or Scene trigger will fire. The commands are documented by the details and examples below.
 
@@ -31,6 +31,14 @@ SetHubPolling (newPollingFlag: “0” or “1”) determines is the WebSocket i
 
 **ChangeChannel**, change the channel of the current activity.
 * Input : newChannel
+* Output: None
+
+**SetSleepTimer**, set the sleep timer to fire in Interval seconds.
+* Input : Interval
+* Output: None
+
+**CancelSleepTimer**, cancel the currently active sleep timer.
+* Input : None
 * Output: None
 
 **SetHubPolling**, when set to 1 the plugin will keep the websocket to the Harmony Hub open between commands and tracks any changes. When 0 only the command is handled and the connection is then closed.
