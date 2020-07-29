@@ -1,5 +1,5 @@
 To simplify integration with other devices you can issue HTTP commands to your Vera as a proxy to control your Hub.
-Use the http commands `get_config`, `get_automation_config`, `list_activities`, `list_devices`, `list_lamps`, `list_device_commands`, `update_config`, `get_current_activity_id`, `power_off`, `start_activity`, `issue_device_command`, `issue_sequence_command`, `change_channel`, `find_activity_by_name`, `find_activity_by_id`, `find_device_by_name`, `find_device_by_id`, `find_sequence_by_name`, `find_sequence_by_id`, as described next to find out all arguments you can use with these functions.
+Use the http commands `get_config`, `get_automation_config`, `list_activities`, `list_devices`, `list_lamps`, `list_device_commands`, `update_config`, `get_current_activity_id`, `power_off`, `start_activity`, `issue_device_command`, `issue_sequence_command`, `change_channel`, `set_sleep_timer`, `cancel_sleep_timer`, `find_activity_by_name`, `find_activity_by_id`, `find_device_by_name`, `find_device_by_id`, `find_sequence_by_name`, `find_sequence_by_id`, as described next to find out all arguments you can use with these functions.
 
 When starting an activity or sending a command any set notifications or Scene trigger will fire.
 
@@ -58,6 +58,11 @@ http://192.168.1.1/port_3480/data_request?id=lr_Harmony66&cmd=get_current_activi
 Issue a device command for device holding button for five seconds;
 ````
 http://192.168.1.1/port_3480/data_request?id=lr_Harmony66&cmd=issue_device_command&cmdP1=21447853&cmdP2=VolumeUp&cmdP3=5
+````
+
+Set the Sleep Timer to fire in 900 seconds (15 minutes);
+````
+http://192.168.1.1/port_3480/data_request?id=lr_Harmony66&cmd=set_sleep_timer&cmdP1=900
 ````
 
 [Back to User Guide index](https://github.com/reneboer/vera-Harmony-Hub/wiki/User-Guide)
